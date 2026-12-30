@@ -1,0 +1,74 @@
+[
+  {
+    "question": "How many days of paid leave do I get per year?",
+    "expect": "22 days of paid leave"
+  },
+  {
+    "question": "Can I paste customer data into an external chatbot?",
+    "expect": "never be pasted into external AI tools"
+  },
+  {
+    "question": "How long is probation?",
+    "expect": "Probation lasts six months"
+  },
+  {
+    "question": "How many sick leave days do I get?",
+    "expect": "10 days of paid sick leave"
+  },
+  {
+    "question": "When are performance reviews held?",
+    "expect": "in March and September"
+  },
+  {
+    "question": "How long is my password?",
+    "expect": "at least 16 characters long"
+  },
+  {
+    "question": "How long do I have to report a lost laptop?",
+    "expect": "within 12 hours"
+  },
+  {
+    "question": "What is the hotel limit per night in Bengaluru?",
+    "expect": "| Bengaluru | 9000 |"
+  },
+  {
+    "question": "What is the mileage rate when I use my own car for work?",
+    "expect": "INR 12 per kilometre"
+  },
+  {
+    "question": "Are minibar items reimbursed on business trips?",
+    "expect": "Minibar items are not reimbursed"
+  },
+  {
+    "question": "How much is the monthly premium for the Plus health plan?",
+    "expect": "| Plus | 1800 INR |"
+  },
+  {
+    "question": "When is open enrollment for health plans?",
+    "expect": "1 to 30 November"
+  },
+  {
+    "question": "How much of my pension does Kestrel match?",
+    "expect": "up to 5% of your base salary"
+  },
+  {
+    "question": "How much is the gym membership reimbursement?",
+    "expect": "reimbursed up to INR 2000 per month"
+  },
+  {
+    "question": "Who is the office manager in Bengaluru?",
+    "expect": "Meera Iyer"
+  },
+  {
+    "question": "Is there car parking at the London office?",
+    "expect": "No car parking"
+  },
+  {
+    "question": "Is there bike storage at the London office?",
+    "expect": "Secure bike storage in the basement"
+  },
+  {
+    "question": "Who manages the Pune headquarters?",
+    "expect": "Rahul Mehta"
+  }
+]
